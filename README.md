@@ -1,3 +1,8 @@
+##  Creadores
+
+* **Santiago Gallego Lopez** - *santiagogallego457@gmail.com* - *2463142*
+* **Mauricio Jimenez David** - *maurojimenes821@gmail.com* - *2651031*
+
 # Filtro de Bloom: Optimización Matemática y Simulación
 
 Una implementación funcional y optimizada de un Filtro de Bloom en Python. Este proyecto aplica criterios matemáticos para la configuración automática de sus parámetros y evalúa su rendimiento mediante simulaciones de falsos positivos.

@@ -99,7 +99,6 @@ class BloomFilter:
 
 
 def generar_palabras(cantidad: int, semilla: int = 42) -> list[str]:
-    """Genera strings aleatorios únicos de longitud variable"""
     rng = random.Random(semilla)
     palabras = set()
     chars = string.ascii_lowercase + string.digits
@@ -114,17 +113,6 @@ def simular_falsos_positivos(
     consultas_negativas: int = 50_000,
     pasos: int = 5,
 ) -> None:
-    """
-    Inserta elementos en distintas cargas (fracciones de n) y mide
-    empíricamente la tasa de falsos positivos en cada punto
-
-    Parámetros
-    ----------
-    n                  : capacidad esperada del filtro
-    p_objetivo         : FP rate con la que se dimensiona el filtro
-    consultas_negativas: cuántos elementos NO insertados se consultan
-    pasos              : niveles de carga a evaluar
-    """
     print("\n" + "="*70)
     print("  SIMULACIÓN DE FALSOS POSITIVOS - FILTRO DE BLOOM")
     print("="*70)
