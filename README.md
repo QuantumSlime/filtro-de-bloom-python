@@ -1,6 +1,6 @@
 # Filtro de Bloom: Optimización Matemática y Simulación
 
-Una implementación funcional y optimizada de un Filtro de Bloom en Python. Este proyecto aplica criterios matemáticos rigurosos para la configuración automática de sus parámetros y evalúa su rendimiento mediante simulaciones empíricas de falsos positivos.
+Una implementación funcional y optimizada de un Filtro de Bloom en Python. Este proyecto aplica criterios matemáticos para la configuración automática de sus parámetros y evalúa su rendimiento mediante simulaciones de falsos positivos.
 
 ## Características Principales
 
@@ -19,7 +19,7 @@ El núcleo del filtro se dimensiona utilizando los siguientes criterios vistos e
 ## Requisitos
 
 * **Python 3.7+**
-* No requiere instalación de dependencias de terceros. Utiliza exclusivamente módulos de la biblioteca estándar de Python (`math`, `hashlib`, `random`, `string`).
+* No requiere instalación de dependencias de terceros. 
 
 ## Uso y Ejecución
 
